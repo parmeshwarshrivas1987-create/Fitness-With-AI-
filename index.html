@@ -1,1 +1,109 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101510">
+  <title>Fitness With AI</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">FITNESS <span>WITH AI</span></div>
+    <button id="language">हिंदी</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p id="welcome">YOUR PERSONAL FITNESS COMPANION</p>
+      <h1>Fitness With <span>AI</span></h1>
+      <p id="subtitle">Your daily fitness dashboard</p>
+    </section>
+
+    <section class="stats">
+      <div class="card">
+        <small id="workoutLabel">Workouts</small>
+        <h2 id="workoutCount">0</h2>
+      </div>
+      <div class="card">
+        <small id="waterLabel">Water Glasses</small>
+        <h2 id="waterCount">0/8</h2>
+      </div>
+      <div class="card">
+        <small id="runLabel">Running KM</small>
+        <h2 id="runCount">0</h2>
+      </div>
+    </section>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#workout">Workout</a>
+      <a href="#running">Running</a>
+      <a href="#nutrition">Food</a>
+      <a href="#coach">AI Coach</a>
+    </nav>
+
+    <section id="home" class="panel">
+      <h2 id="homeTitle">Your Fitness Dashboard</h2>
+      <p id="homeText">Build healthy habits at your own pace.</p>
+    </section>
+
+    <section id="workout" class="panel">
+      <h2 id="workoutTitle">Workout Planner</h2>
+      <form id="workoutForm">
+        <input id="exercise" placeholder="Exercise name" required>
+        <input id="sets" type="number" min="1" max="30" placeholder="Sets" required>
+        <input id="reps" type="number" min="1" max="100" placeholder="Reps" required>
+        <button type="submit">Save Workout</button>
+      </form>
+      <div id="workoutList"></div>
+    </section>
+
+    <section id="running" class="panel">
+      <h2 id="runningTitle">Running Tracker</h2>
+      <p>Distance: <strong id="distance">0.00 km</strong></p>
+      <button id="startRun">Start GPS</button>
+      <button id="stopRun">Stop & Save</button>
+      <p id="gpsStatus">Ready to start</p>
+      <div id="runList"></div>
+    </section>
+
+    <section id="nutrition" class="panel">
+      <h2 id="foodTitle">Nutrition Diary</h2>
+      <form id="foodForm">
+        <input id="food" placeholder="Enter your meal" required>
+        <select id="mealType">
+          <option>Breakfast</option>
+          <option>Lunch</option>
+          <option>Snack</option>
+          <option>Dinner</option>
+        </select>
+        <button type="submit">Save Meal</button>
+      </form>
+      <div id="foodList"></div>
+    </section>
+
+    <section id="water" class="panel">
+      <h2>Water Tracker</h2>
+      <h2 id="waterDisplay">0 / 8</h2>
+      <button id="addWater">+ Add Water</button>
+      <button id="resetWater">Reset</button>
+    </section>
+
+    <section id="coach" class="panel">
+      <h2>✦ AI Fitness Coach</h2>
+      <p id="coachMessage">Choose a topic for a helpful reminder.</p>
+      <button data-tip="workout">Workout</button>
+      <button data-tip="running">Running</button>
+      <button data-tip="food">Nutrition</button>
+      <button data-tip="rest">Rest</button>
+      <p class="small">This first version uses built-in tips, not a live AI service.</p>
+    </section>
+  </main>
+
+  <footer>FITNESS WITH AI • HEALTHY HABITS</footer>
+  <script src="app.js"></script>
+</body>
+</html>
