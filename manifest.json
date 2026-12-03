@@ -1,1 +1,14 @@
 
+{
+  "name": "Fitness With AI",
+  "short_name": "Fitness AI",
+  "description": "Your personal fitness companion",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101510",
+  "theme_color": "#101510"
+}
+
